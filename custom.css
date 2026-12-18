@@ -1,0 +1,40 @@
+.race-heading {
+    padding-inline: 1rem;
+    text-align: center;
+}
+
+.race-list {
+    padding: 1.25rem;
+    background-color: #f4f8f9;
+    border-left: 4px solid #0085a1;
+    color: #212529;
+    font-family: "Lora", Georgia, serif;
+}
+
+.race-list strong {
+    color: #075d70;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+.race-list ol,
+.race-list ol > li:last-child {
+    margin-bottom: 0;
+}
+
+.race-video {
+    margin: 1.5rem 0 1rem;
+    text-align: right;
+}
+
+.race-video a {
+    color: #075d70;
+    text-decoration: underline;
+}
+
+.medal-map iframe {
+    display: block;
+    width: 100%;
+    height: clamp(560px, 85vh, 1000px);
+    margin-bottom: 1rem;
+    border: 0;
+}
